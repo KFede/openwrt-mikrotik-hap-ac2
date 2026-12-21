@@ -2,7 +2,7 @@
 Własna kompilacja OpenWrt dla routera MikroTik hAP ac2
 
 - Urządzenie: MikroTik hAP ac² (ipq40xx/mikrotik)
-- Bazowa wersja OpenWrt: OpenWrt 25.12.5
+- Bazowa wersja OpenWrt: OpenWrt 25.12.7
 - Pamięć masowa: Pendrive USB podłączony pod /mnt/*** (zalecany do przechowywania statystyk RRD i logów).
 
 
